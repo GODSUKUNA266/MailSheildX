@@ -1,0 +1,6 @@
+{
+  "name": "PHISHGUARD AI",
+  "description": "AI-powered phishing email detection, stylometric authorship estimation, URL intelligence, email authentication auditing, and threat intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
